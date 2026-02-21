@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studyeet Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">
+        <div class="logo-circle"></div>
+        IGS Informatics Club
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search courses, materials, or announcements" />
+      </div>
+
+      <div class="profile">
+        <img src="https://i.pravatar.cc/150?img=3" />
+        <span>Alex Johnson</span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="dashboard">
+        <!-- LEFT SIDE -->
+        <div>
+          <div class="hero">
+            <div class="hero-left">
+              <h2>Welcome back, Alex Johnson!</h2>
+              <p>Here's your learning progress today.</p>
+
+              <div class="progress-card">
+                <small>Daily Study Goal</small>
+                <div class="progress-bar">
+                  <div class="progress-fill"></div>
+                </div>
+                <small>2.7 hours of 4 hours completed</small>
+              </div>
+            </div>
+
+            <div class="gpa-card">
+              <h3>Current GPA</h3>
+              <p>3.85</p>
+            </div>
+          </div>
+
+          <h3 class="section-title">Quick Access</h3>
+
+          <div class="quick-access">
+            <div class="card">
+              <div class="icon-box blue">
+                <i class="fa-solid fa-book-open"></i>
+              </div>
+              <h4>My Courses</h4>
+              <small>6 Active</small>
+            </div>
+
+            <div class="card">
+              <div class="icon-box yellow">
+                <i class="fa-solid fa-file-pen"></i>
+              </div>
+              <h4>Assignments</h4>
+              <small>3 Pending</small>
+            </div>
+
+            <div class="card">
+              <div class="icon-box lightblue">
+                <i class="fa-solid fa-chart-column"></i>
+              </div>
+              <h4>Grades</h4>
+              <small>View All</small>
+            </div>
+
+            <div class="card">
+              <div class="icon-box green">
+                <i class="fa-solid fa-calendar-days"></i>
+              </div>
+              <h4>Calendar</h4>
+              <small>2 Today</small>
+            </div>
+          </div>
+          <!-- ONGOING COURSES -->
+          <div class="section-header">
+            <h3>Ongoing Courses</h3>
+            <a href="#">View All →</a>
+          </div>
+
+          <div class="course-wrapper">
+            <div class="course-list">
+              <div class="course-card">
+                <div class="course-image">
+                  <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904" />
+                  <div class="progress-badge">75% Complete</div>
+                </div>
+                <div class="course-body">
+                  <h4>Advanced Mathematics</h4>
+                  <small>Dr. Sarah Johnson</small>
+
+                  <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 75%"></div>
+                  </div>
+
+                  <div class="course-footer">
+                    <span>Tomorrow, 10:00 AM</span>
+                    <button class="resume-btn"><i class="fa-solid fa-play"></i> Resume</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="course-card">
+                <div class="course-image">
+                  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" />
+                  <div class="progress-badge">60% Complete</div>
+                </div>
+                <div class="course-body">
+                  <h4>Computer Science Fundamentals</h4>
+                  <small>Prof. Michael Chen</small>
+
+                  <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 60%"></div>
+                  </div>
+
+                  <div class="course-footer">
+                    <span>Today, 2:00 PM</span>
+                    <button class="resume-btn"><i class="fa-solid fa-play"></i> Resume</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="course-card">
+                <div class="course-image">
+                  <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0" />
+                  <div class="progress-badge">40% Complete</div>
+                </div>
+                <div class="course-body">
+                  <h4>Physics Laboratory</h4>
+                  <small>Dr. Emily Davis</small>
+
+                  <div class="course-progress">
+                    <div class="course-progress-fill" style="width: 40%"></div>
+                  </div>
+
+                  <div class="course-footer">
+                    <span>Friday, 9:00 AM</span>
+                    <button class="resume-btn"><i class="fa-solid fa-play"></i> Resume</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- UPCOMING DEADLINES -->
+          <h3 class="section-title">Upcoming Deadlines</h3>
+
+          <div class="deadline-card">
+            <div class="deadline-left">
+              <div class="dot red"></div>
+              <div>
+                <strong>Calculus Problem Set 3</strong><br />
+                <small>Advanced Mathematics</small>
+              </div>
+            </div>
+            <div>
+              <small>Due Tomorrow</small><br />
+              <span class="status pending">Pending</span>
+            </div>
+          </div>
+
+          <div class="deadline-card">
+            <div class="deadline-left">
+              <div class="dot orange"></div>
+              <div>
+                <strong>Programming Assignment 2</strong><br />
+                <small>Computer Science</small>
+              </div>
+            </div>
+            <div>
+              <small>Due Dec 15</small><br />
+              <span class="status submitted">Submitted</span>
+            </div>
+          </div>
+
+          <div class="deadline-card">
+            <div class="deadline-left">
+              <div class="dot green"></div>
+              <div>
+                <strong>Lab Report - Motion Analysis</strong><br />
+                <small>Physics</small>
+              </div>
+            </div>
+            <div>
+              <small>Due Dec 20</small><br />
+              <span class="status pending">Pending</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div>
+          <div class="sidebar-card profile-summary">
+            <h4>Profile Summary</h4>
+            <img src="https://i.pravatar.cc/150?img=5" />
+            <p><strong>Alex Johnson</strong></p>
+            <small>Student ID: STU2024001</small>
+            <br /><small>Current GPA: 3.85</small>
+
+            <div class="button">
+              <i class="fa-solid fa-download"></i>
+              Download Materials
+            </div>
+
+            <div class="button">
+              <i class="fa-solid fa-video"></i>
+              Join Live Class
+            </div>
+
+            <div class="button">
+              <i class="fa-solid fa-envelope"></i>
+              Contact Lecturer
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <h4>Upcoming Events</h4>
+            <div class="event">
+              <i class="fa-solid fa-circle-exclamation" style="color: #f59e0b; margin-right: 6px"></i>
+              <strong>Math Quiz</strong>
+              <small>Dec 15 at 10:00 AM</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
